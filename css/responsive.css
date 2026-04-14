@@ -1,0 +1,363 @@
+/* ============================================
+   RESPONSIVE STYLES
+   ============================================ */
+
+/* --- Tablet (max-width: 1024px) --- */
+@media (max-width: 1024px) {
+  :root {
+    --font-size-6xl: 2.75rem;
+    --font-size-5xl: 2.25rem;
+    --font-size-4xl: 1.875rem;
+  }
+
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  
+  .home-about {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .home-about-image {
+    order: -1;
+  }
+
+  .home-about-image::after {
+    display: none;
+  }
+
+  .home-news-section .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-activities .activity-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card-featured {
+    grid-template-columns: 1fr;
+  }
+
+  .card-featured .card-image {
+    min-height: 250px;
+  }
+
+  .berita-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .visi-misi {
+    grid-template-columns: 1fr;
+  }
+
+  .struktur-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sejarah-section {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .kontak-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+  }
+
+  .related-news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-stats {
+    gap: var(--space-8);
+  }
+}
+
+/* --- Mobile Large (max-width: 768px) --- */
+@media (max-width: 768px) {
+  :root {
+    --font-size-6xl: 2.25rem;
+    --font-size-5xl: 1.875rem;
+    --font-size-4xl: 1.5rem;
+    --font-size-3xl: 1.25rem;
+    --container-padding: var(--space-4);
+    --navbar-height: 64px;
+  }
+
+  .section {
+    padding: var(--space-12) 0;
+  }
+
+  /* Navbar Mobile */
+  .mobile-toggle {
+    display: flex;
+  }
+
+  .navbar-menu {
+    position: fixed;
+    top: var(--navbar-height);
+    left: 0;
+    right: 0;
+    background: var(--color-bg);
+    flex-direction: column;
+    padding: var(--space-4);
+    gap: var(--space-1);
+    box-shadow: var(--shadow-xl);
+    border-bottom: 1px solid var(--color-border);
+    transform: translateY(-100%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-base);
+  }
+
+  .navbar-menu.open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .navbar-transparent .navbar-menu {
+    background: rgba(13, 59, 16, 0.95);
+    backdrop-filter: blur(20px);
+  }
+
+  .navbar-link {
+    width: 100%;
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-md);
+  }
+
+  /* Grid */
+  .grid-2, .grid-3, .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .home-news-section .news-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-activities .activity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+  }
+
+  .berita-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .berita-toolbar {
+    flex-direction: column;
+  }
+
+  .search-bar {
+    width: 100%;
+  }
+
+  .search-input-wrapper {
+    min-width: auto;
+  }
+
+  .filter-tabs {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: var(--space-2);
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .filter-tab {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-3);
+  }
+
+  .struktur-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .footer-about {
+    padding-right: 0;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: var(--space-3);
+    text-align: center;
+  }
+
+  .related-news-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dokumentasi-tabs {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .doc-tab {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .dokumentasi-filter {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: auto;
+    padding: calc(var(--navbar-height) + var(--space-12)) 0 var(--space-12);
+  }
+
+  .hero-content {
+    padding: var(--space-8) 0;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .hero-geometric-1,
+  .hero-geometric-2,
+  .hero-geometric-3 {
+    display: none;
+  }
+
+  /* Article */
+  .article-title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .article-meta {
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .article-content {
+    font-size: var(--font-size-base);
+  }
+
+  .article-cover img {
+    height: 250px;
+  }
+
+  /* Page header */
+  .page-header {
+    padding: calc(var(--navbar-height) + var(--space-8)) 0 var(--space-8);
+  }
+
+  /* Contact */
+  .kontak-form-card {
+    padding: var(--space-6);
+  }
+}
+
+/* --- Mobile Small (max-width: 480px) --- */
+@media (max-width: 480px) {
+  :root {
+    --font-size-6xl: 1.875rem;
+    --font-size-5xl: 1.5rem;
+    --font-size-4xl: 1.25rem;
+  }
+
+  .navbar-brand .brand-text {
+    display: none;
+  }
+
+  .home-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .struktur-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-badge {
+    font-size: var(--font-size-xs);
+  }
+
+  .card-body {
+    padding: var(--space-4);
+  }
+
+  .article-share {
+    flex-wrap: wrap;
+  }
+
+  .pagination {
+    gap: var(--space-1);
+  }
+
+  .pagination-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .back-to-top {
+    right: var(--space-4);
+    bottom: var(--space-4);
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* --- Desktop Wide (min-width: 1280px) --- */
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1240px;
+  }
+}
+
+/* --- Print --- */
+@media print {
+  .navbar, .footer, .back-to-top, .theme-toggle, .mobile-toggle {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  .hero {
+    min-height: auto;
+    background: none;
+    color: black;
+  }
+}
