@@ -25,9 +25,7 @@ function getCurrentPageId(route) {
   if (route === '#/' || route === '' || route === '#') return 'beranda';
   if (route.startsWith('#/berita/')) return 'berita-detail';
   if (route === '#/berita') return 'berita';
-  if (route === '#/dokumentasi') return 'dokumentasi';
   if (route === '#/tentang') return 'tentang';
-  if (route === '#/kontak') return 'kontak';
   return 'beranda';
 }
 
@@ -53,14 +51,8 @@ function renderPage() {
       const id = route.split('/').pop();
       content = renderBeritaDetailPage(id);
       break;
-    case 'dokumentasi':
-      content = renderDokumentasiPage();
-      break;
     case 'tentang':
       content = renderTentangPage();
-      break;
-    case 'kontak':
-      content = renderKontakPage();
       break;
     default:
       content = renderHomePage();
@@ -92,9 +84,7 @@ function updatePageTitle(pageId) {
     'beranda': 'Beranda',
     'berita': 'Berita & Kegiatan',
     'berita-detail': 'Detail Berita',
-    'dokumentasi': 'Dokumentasi',
-    'tentang': 'Tentang Kami',
-    'kontak': 'Kontak'
+    'tentang': 'Tentang Kami'
   };
   document.title = `${titles[pageId] || 'Beranda'} — DPD Pengajian Al-Hidayah Kab. Jember`;
 }
@@ -253,7 +243,6 @@ function renderPageContent() {
   let content = '';
   switch (pageId) {
     case 'berita': content = renderBeritaPage(); break;
-    case 'dokumentasi': content = renderDokumentasiPage(); break;
     default: return;
   }
 
@@ -381,10 +370,6 @@ function init() {
       window.appState.searchQuery = '';
       window.appState.activeCategory = 'Semua';
       window.appState.currentPage = 1;
-    }
-    if (pageId !== 'dokumentasi') {
-      window.appState.docTab = 'foto';
-      window.appState.docEventFilter = 'Semua';
     }
     renderPage();
   });

@@ -5,281 +5,157 @@
 const NEWS_DATA = [
   {
     id: 1,
-    title: "Pengajian Akbar Memperingati Isra Mi'raj Nabi Muhammad SAW 1447 H",
-    excerpt: "DPD Pengajian Al-Hidayah Kabupaten Jember mengadakan pengajian akbar dalam rangka memperingati Isra Mi'raj Nabi Muhammad SAW yang dihadiri lebih dari 500 jamaah.",
-    content: `<p>Alhamdulillah, DPD Pengajian Al-Hidayah Kabupaten Jember berhasil menyelenggarakan Pengajian Akbar dalam rangka memperingati Isra Mi'raj Nabi Muhammad SAW 1447 H yang berlangsung di Masjid Agung Baitul Amin Jember.</p>
-    <p>Acara yang digelar pada hari Minggu ini dihadiri oleh lebih dari 500 jamaah dari berbagai penjuru Kabupaten Jember. Ustadz Dr. H. Ahmad Fauzi, M.Ag. selaku pemateri utama menyampaikan hikmah perjalanan Isra Mi'raj dan relevansinya dengan kehidupan umat Islam di era modern.</p>
-    <blockquote>"Isra Mi'raj mengajarkan kita tentang ketaatan, kesabaran, dan kekuatan iman. Peristiwa agung ini menjadi pengingat bahwa tidak ada yang mustahil bagi Allah SWT," ujar Ustadz Ahmad Fauzi.</blockquote>
+    title: "Peringatan Nuzulul Qur'an dan Buka Bersama",
+    excerpt: "DPD Pengajian Al-Hidayah Kabupaten Jember bersama DPD Partai Golkar Kabupaten Jember mengadakan pengajian akbar dalam rangka memperingati Nuzulul Qur'an dan Buka Puasa Bersama yang dihadiri lebih dari 500 jamaah.",
+    content: `<p>Alhamdulillah, sinergi antara DPD Pengajian Al-Hidayah Kabupaten Jember dan DPD Partai Golkar Kabupaten Jember berhasil mewujudkan Pengajian Akbar dalam rangka memperingati Nuzulul Qur'an 1447 H sekaligus Buka Puasa Bersama. Acara khidmat ini berlangsung di Masjid Agung Baitul Amin Jember.</p>
+    <p>Acara yang digelar pada sore hari ini dihadiri oleh lebih dari 500 jamaah serta jajaran pengurus dari kedua organisasi. Ustadz Dr. H. Ahmad Fauzi, M.Ag. selaku pemateri utama menyampaikan hikmah turunnya Al-Qur'an sebagai kompas moral dalam berorganisasi dan bermasyarakat.</p>
+    <blockquote>"Nuzulul Qur'an mengingatkan kita bahwa keberkahan hadir saat kita menjadikan Al-Qur'an sebagai panduan. Kolaborasi hari ini adalah wujud nyata dari ukhuwah islamiyah dan semangat pengabdian untuk masyarakat Jember," ujar Ustadz Ahmad Fauzi.</blockquote>
     <h2>Rangkaian Acara</h2>
-    <p>Kegiatan dimulai pukul 08.00 WIB dengan pembacaan Al-Quran dan shalawat nabi. Dilanjutkan dengan sambutan dari Ketua DPD Al-Hidayah Kabupaten Jember, H. Muhammad Ridwan, S.Pd.I., yang menyampaikan rasa syukur atas antusiasme jamaah.</p>
-    <p>Selain ceramah utama, acara juga dimeriahkan dengan penampilan grup hadrah Al-Hidayah dan pembagian doorprize bagi jamaah yang hadir.</p>`,
+    <p>Kegiatan dimulai pukul 15.30 WIB dengan lantunan ayat suci Al-Qur'an dan selawat nabi. Acara dilanjutkan dengan sambutan hangat dari Ketua DPD Al-Hidayah Jember serta perwakilan dari jajaran pimpinan DPD Partai Golkar Kabupaten Jember, yang menekankan pentingnya menjaga silaturahmi antara organisasi keagamaan dan elemen politik demi kemaslahatan umat.</p>
+    <p>Selain tausiyah, acara ini juga dimeriahkan oleh penampilan grup hadrah Al-Hidayah. Sebagai bentuk kepedulian sosial, rangkaian kegiatan diakhiri dengan pembagian paket sembako dan santunan, yang kemudian ditutup dengan doa serta buka puasa bersama saat adzan maghrib berkumandang.</p>`,
     category: "Pengajian",
     date: "2026-02-15",
     author: "Admin Al-Hidayah",
-    image: null,
+    image: "images/berita/1.jpg",
     featured: true,
     readTime: "5 menit"
   },
   {
     id: 2,
-    title: "Program Santunan Anak Yatim dan Dhuafa Ramadhan 1447 H",
-    excerpt: "Al-Hidayah Jember menyalurkan santunan kepada 200 anak yatim dan 100 keluarga dhuafa di seluruh wilayah Kabupaten Jember.",
-    content: `<p>Dalam rangka menyambut bulan suci Ramadhan 1447 H, DPD Pengajian Al-Hidayah Kabupaten Jember menggelar program santunan bagi anak yatim dan kaum dhuafa.</p>
-    <p>Total sebanyak 200 anak yatim dan 100 keluarga dhuafa dari 5 kecamatan di Kabupaten Jember menerima santunan berupa sembako, uang tunai, dan perlengkapan sekolah.</p>
-    <h2>Rincian Bantuan</h2>
-    <ul>
-      <li>Paket sembako senilai Rp 500.000 per keluarga</li>
-      <li>Santunan tunai untuk anak yatim</li>
-      <li>Perlengkapan sekolah untuk anak-anak</li>
-      <li>Baju baru untuk menyambut Hari Raya</li>
-    </ul>
-    <p>Program ini merupakan wujud kepedulian organisasi terhadap sesama, khususnya mereka yang membutuhkan di bulan penuh berkah ini.</p>`,
+    title: "Bimbingan Teknis Pengelolaan Media Organisasi",
+    excerpt: "DPP Pengajian Al-Hidayah menyelenggarakan Bimbingan Teknis (Bimtek) Pengelolaan Media Organisasi secara daring via Zoom untuk meningkatkan kompetensi digital pengurus Al-Hidayah di seluruh tingkatan.",
+    content: `<p>Guna menyelaraskan strategi komunikasi di era digital, DPP Pengajian Al-Hidayah secara resmi menggelar Bimbingan Teknis (Bimtek) Pengelolaan Media Organisasi. Mengingat luasnya jangkauan organisasi, kegiatan ini dilaksanakan secara virtual melalui platform Zoom Cloud Meetings yang diikuti oleh pengurus dari tingkat Pusat, Daerah, hingga Cabang.</p>
+    <p>Acara ini dibuka langsung oleh Ketua Umum DPP Pengajian Al-Hidayah. Dalam arahannya, beliau menekankan bahwa penguasaan media teknologi informasi adalah kunci agar pesan-pesan organisasi tetap relevan dan mampu menjangkau jemaah di mana pun mereka berada.</p>
+    <p>Materi yang disampaikan meliputi strategi konten digital, manajemen media sosial, teknik fotografi dan videografi sederhana, serta optimalisasi platform online untuk dakwah. Sesi tanya jawab yang interaktif memungkinkan para peserta untuk berdiskusi langsung dengan narasumber ahli di bidang komunikasi dan teknologi informasi.</p>
+    <p>Kegiatan ini diharapkan dapat memperkuat kapasitas digital pengurus Al-Hidayah sehingga mampu menyebarkan syiar Islam dengan lebih efektif dan menjangkau generasi muda yang semakin akrab dengan teknologi digital.</p>`, 
     category: "Sosial",
     date: "2026-03-01",
     author: "Bidang Sosial",
-    image: null,
+    image: "images/berita/2.jpg",
     featured: false,
     readTime: "4 menit"
   },
   {
     id: 3,
-    title: "Pelatihan Tahsin dan Tahfizh Al-Quran untuk Remaja Jember",
-    excerpt: "Program pelatihan membaca dan menghafal Al-Quran dengan metode modern untuk generasi muda Jember yang diikuti oleh 150 peserta.",
-    content: `<p>DPD Pengajian Al-Hidayah Kabupaten Jember meluncurkan program pelatihan Tahsin dan Tahfizh Al-Quran yang ditujukan khusus untuk remaja usia 13-21 tahun.</p>
-    <p>Program yang berlangsung selama 3 bulan ini menggunakan metode pembelajaran modern yang menggabungkan teknik klasik dengan pendekatan teknologi digital.</p>
-    <h2>Metode Pembelajaran</h2>
-    <p>Peserta akan diajarkan cara membaca Al-Quran dengan tajwid yang benar (tahsin) serta teknik menghafal (tahfizh) yang efektif. Setiap peserta mendapatkan akses ke aplikasi pembelajaran digital sebagai media pendukung.</p>
-    <p>Program ini dibimbing oleh 10 ustadz/ustadzah yang berpengalaman dan bersertifikat sanad Al-Quran.</p>`,
+    title: "Peringatan Isra' Mi'raj Nabi Muhammad SAW",
+    excerpt: "DPD Pengajian Al-Hidayah Kabupaten Jember menyelenggarakan pengajian akbar dalam rangka memperingati Isra' Mi'raj Nabi Muhammad SAW 1447 H yang dihadiri ratusan jamaah di Masjid Agung Baitul Amin.",
+    content: `<p>Alhamdulillah, DPD Pengajian Al-Hidayah Kabupaten Jember sukses menyelenggarakan Pengajian Akbar dalam rangka memperingati Isra' Mi'raj Nabi Muhammad SAW 1447 H. Acara yang berlangsung penuh khidmat ini dilaksanakan secara luring di Masjid Agung Baitul Amin Jember dan dihadiri oleh jajaran pengurus serta ratusan jamaah dari berbagai kecamatan.</p>
+    <p>Dalam tausiyahnya, pemateri utama mengupas tuntas hikmah perjalanan spiritual Rasulullah SAW dari Masjidil Haram ke Sidratul Muntaha. Fokus utama yang ditekankan adalah perintah salat lima waktu sebagai fondasi kekuatan iman dan disiplin bagi setiap kader organisasi dalam menjalankan syariat Islam.</p>
+    <blockquote>"Peristiwa Isra' Mi'raj adalah pengingat akan kekuasaan Allah SWT dan pentingnya ketaatan. Momentum ini harus kita jadikan sarana memperkuat iman dan mempererat silaturahmi antar anggota Al-Hidayah demi kemaslahatan umat di Jember," ujar pimpinan DPD Pengajian Al-Hidayah Kabupaten Jember.</blockquote>
+    <h2>Rangkaian Acara</h2>
+    <p>Kegiatan dimulai dengan pembacaan ayat-ayat suci Al-Qur'an dan selawat nabi yang dibawakan secara khidmat. Acara kemudian dilanjutkan dengan pemaparan program kerja dakwah sosial yang akan dilaksanakan di wilayah Kabupaten Jember untuk periode mendatang.</p>
+    <p>Peringatan agung ini ditutup dengan doa bersama untuk keselamatan bangsa. Sebagai bentuk rasa syukur, panitia juga membagikan bingkisan kepada jamaah yang hadir, yang semakin menambah suasana kekeluargaan dan kebersamaan dalam kegiatan tersebut.</p>`,
     category: "Pendidikan",
     date: "2026-02-20",
     author: "Bidang Pendidikan",
-    image: null,
+    image: "images/berita/3.jpg",
     featured: false,
     readTime: "3 menit"
   },
   {
     id: 4,
-    title: "Safari Dakwah Ramadhan: Menebarkan Kebaikan di Pelosok Jember",
-    excerpt: "Tim dakwah Al-Hidayah mengunjungi 20 musholla dan masjid di daerah terpencil Kabupaten Jember selama bulan Ramadhan.",
-    content: `<p>Safari Dakwah Ramadhan 1447 H menjadi program unggulan DPD Pengajian Al-Hidayah Kabupaten Jember. Tim dakwah yang terdiri dari 15 mubaligh mengunjungi 20 musholla dan masjid di daerah terpencil Kabupaten Jember.</p>
-    <p>Program ini bertujuan untuk menyebarkan syiar Islam dan memberikan pencerahan keagamaan kepada masyarakat yang minim akses terhadap kajian keislaman.</p>
-    <h2>Wilayah yang Dikunjungi</h2>
-    <p>Tim dakwah menjangkau wilayah-wilayah di Kecamatan Silo, Tempurejo, Kalisat, Sukowono, dan Jelbuk. Di setiap lokasi, tim memberikan ceramah, kajian kitab, dan diskusi interaktif bersama masyarakat.</p>`,
+    title: "Latihan Perdana Grup Qasidah Hadrah Al-Hidayah Kab. Jember",
+    excerpt: "Grup Qasidah Hadrah Al-Hidayah Kabupaten Jember memulai latihan perdana di bawah bimbingan Dr. Hj. Istifadah, M.Pd.I sebagai upaya melestarikan seni islami dan memperkuat syiar dakwah.",
+    content: `<p>Semangat syiar melalui seni islami kembali digaungkan oleh DPD Pengajian Al-Hidayah Kabupaten Jember. Bertempat di sekretariat organisasi, Grup Qasidah Hadrah Al-Hidayah resmi melaksanakan latihan perdana yang diikuti oleh para kader yang antusias mengembangkan bakat di bidang seni musik islami.</p>
+    <p>Kegiatan ini dibina langsung oleh <strong>Dr. Hj. Istifadah, M.Pd.I</strong>. Dalam arahannya, beliau menekankan bahwa hadrah bukan sekadar hiburan, melainkan sarana dakwah untuk menyampaikan pesan-pesan kebaikan dan kecintaan kepada Rasulullah SAW melalui lantunan selawat yang harmonis.</p>
+    <blockquote>"Latihan ini adalah langkah awal kita untuk membangun tim yang solid. Saya berharap melalui grup qasidah ini, Al-Hidayah Jember dapat hadir di tengah masyarakat dengan wajah dakwah yang santun, indah, dan menyentuh hati," ujar Dr. Hj. Istifadah, M.Pd.I.</blockquote>
+    <h2>Fokus Latihan</h2>
+    <p>Pada pertemuan pertama ini, latihan difokuskan pada penyelarasan teknik dasar pukulan terbang (rebana) dan olah vokal untuk beberapa lagu selawat populer. Para peserta tampak antusias mengikuti instruksi teknis agar menghasilkan irama yang presisi dan padu.</p>
+    <p>Ke depan, grup qasidah ini dipersiapkan untuk mengisi berbagai agenda resmi organisasi maupun undangan kegiatan keagamaan di wilayah Kabupaten Jember. Latihan rutin akan terus dilaksanakan guna meningkatkan kualitas performa dan kekompakan tim.</p>`,
     category: "Pengajian",
     date: "2026-03-10",
     author: "Tim Dakwah",
-    image: null,
+    image: "images/berita/4.jpg",
     featured: false,
     readTime: "4 menit"
   },
   {
     id: 5,
-    title: "Bakti Sosial: Operasi Katarak Gratis bagi Warga Kurang Mampu",
-    excerpt: "Al-Hidayah bekerja sama dengan RS Bina Sehat menyelenggarakan operasi katarak gratis untuk 50 pasien dari keluarga kurang mampu.",
-    content: `<p>DPD Pengajian Al-Hidayah Kabupaten Jember bekerja sama dengan Rumah Sakit Bina Sehat Jember menyelenggarakan program operasi katarak gratis bagi warga kurang mampu.</p>
-    <p>Sebanyak 50 pasien dari berbagai kecamatan di Kabupaten Jember mendapatkan layanan operasi katarak secara cuma-cuma. Program ini merupakan bagian dari komitmen organisasi dalam bidang kesehatan masyarakat.</p>
-    <h2>Prosedur Pelaksanaan</h2>
-    <p>Sebelum operasi, seluruh pasien menjalani screening kesehatan menyeluruh untuk memastikan kesiapan mereka. Tim medis yang terdiri dari dokter spesialis mata berpengalaman melakukan operasi dengan teknologi phacoemulsification terkini.</p>`,
+    title: "DPD Pengajian Al-Hidayah Jember Ikuti Senam Sehat HUT ke-71 IIDI",
+    excerpt: "Membangun sinergi dan kebugaran, DPD Pengajian Al-Hidayah Jember bersama GOW mengikuti senam sehat dalam rangka memperingati HUT ke-71 Ikatan Istri Dokter Indonesia (IIDI) Cabang Jember.",
+    content: `<p>Dalam semangat menjaga kebugaran dan mempererat tali silaturahmi antarorganisasi, <strong>DPD Pengajian Al-Hidayah Kabupaten Jember</strong> turut serta dalam kegiatan Senam Sehat Bersama Masyarakat. Acara ini diselenggarakan dalam rangka memperingati <strong>HUT ke-71 Ikatan Istri Dokter Indonesia (IIDI) Cabang Jember</strong> pada Sabtu, 10 Januari 2026.</p>
+    <p>Kehadiran Al-Hidayah dalam agenda ini merupakan bentuk kolaborasi aktif bersama <strong>Gabungan Organisasi Wanita (GOW)</strong> Kabupaten Jember. Kegiatan yang berlangsung meriah ini bertujuan untuk mengampanyekan gaya hidup sehat sekaligus memperkuat jejaring sosial antar elemen perempuan di Jember.</p>
+    <blockquote>"Kesehatan adalah nikmat yang harus kita jaga. Melalui sinergi bersama IIDI dan GOW dalam senam sehat ini, kita berharap seluruh kader Al-Hidayah tetap bugar sehingga dapat menjalankan aktivitas dakwah dan sosial dengan maksimal. Semoga kita semua sehat selalu, Amin," ujar perwakilan pengurus DPD Al-Hidayah Jember.</blockquote>
+    <h2>Sinergi Antar Organisasi</h2>
+    <p>Acara yang dipusatkan di area terbuka ini diikuti oleh berbagai lapisan masyarakat. Selain senam bersama, momen ini juga menjadi ajang dialog santai antar organisasi wanita untuk saling mendukung program kerja di bidang kesehatan dan kesejahteraan keluarga.</p>
+    <p>Keikutsertaan DPD Pengajian Al-Hidayah Jember menegaskan komitmen organisasi untuk selalu hadir dalam kegiatan kemasyarakatan yang positif. Dokumentasi kegiatan ini mencatat semangat kebersamaan yang tinggi, sejalan dengan visi organisasi untuk menciptakan masyarakat yang sehat secara lahir maupun batin.</p>`,
     category: "Sosial",
     date: "2026-01-25",
     author: "Bidang Sosial",
-    image: null,
+    image: "images/berita/5.jpg",
     featured: false,
     readTime: "3 menit"
   },
   {
-    id: 6,
-    title: "Wisuda Santri Tahfizh: 30 Penghafal Al-Quran Baru dari Jember",
-    excerpt: "Tiga puluh santri binaan Al-Hidayah berhasil menyelesaikan hafalan 30 juz Al-Quran dan diwisuda dalam acara yang penuh haru.",
-    content: `<p>Momen membanggakan kembali diukir oleh DPD Pengajian Al-Hidayah Kabupaten Jember dengan diwisudanya 30 santri yang telah menyelesaikan hafalan 30 juz Al-Quran.</p>
-    <p>Acara wisuda yang digelar di Aula Pemkab Jember ini dihadiri oleh Bupati Jember, Ketua DPRD, serta para tokoh agama dan masyarakat.</p>
-    <p>Para wisudawan merupakan peserta program Tahfizh intensif yang telah berjalan selama 2 tahun. Mereka berasal dari berbagai latar belakang, mulai dari pelajar SMA hingga mahasiswa.</p>`,
+    id: 6, 
+    title: "Peringatan Hari Ibu Gabungan Organisasi Wanita (GOW) Kabupaten Jember",
+    excerpt: "GOW Jember menyelenggarakan peringatan Hari Ibu sebagai momentum penguatan peran perempuan dalam mencetak generasi unggul demi menyongsong Indonesia Emas 2045.",
+    content: `<p>Gabungan Organisasi Wanita (GOW) Kabupaten Jember sukses menyelenggarakan acara peringatan Hari Ibu yang berlangsung dengan khidmat. Kegiatan ini dihadiri oleh berbagai elemen organisasi wanita se-Kabupaten Jember untuk memperkuat silaturahmi dan sinergi antarperempuan di berbagai bidang.</p>
+    <p>Dalam peringatan tahun ini, GOW Jember secara khusus mengusung semangat <strong>"Perempuan Berdaya, Generasi Cerah Menuju Indonesia Emas 2045"</strong>. Tagline ini merefleksikan pentingnya peran ibu dan kaum perempuan sebagai pilar utama dalam mendidik dan menyiapkan generasi masa depan yang berkualitas.</p>
+    <blockquote>"Perempuan berdaya adalah kunci untuk menciptakan generasi yang cerah. Melalui momentum Hari Ibu ini, kita bulatkan tekad untuk terus berkontribusi dalam membangun fondasi bangsa yang kuat menuju Indonesia Emas 2045," tegas Ketua GOW Kabupaten Jember dalam sambutannya.</blockquote>
+    <h2>Refleksi dan Pemberdayaan</h2>
+    <p>Rangkaian acara diisi dengan berbagai refleksi mengenai perjuangan kaum perempuan dan peran strategis mereka dalam ketahanan keluarga. Seluruh anggota organisasi yang tergabung dalam GOW diajak untuk terus meningkatkan kapasitas diri agar mampu menjawab tantangan zaman yang semakin kompleks.</p>
+    <p>Acara ditutup dengan komitmen bersama untuk terus mengawal program-program pemberdayaan perempuan di Jember. Diharapkan melalui kegiatan ini, semangat kebersamaan antarorganisasi wanita semakin solid dalam mengabdi kepada masyarakat dan negara.</p>`,
     category: "Pendidikan",
     date: "2026-03-20",
     author: "Bidang Pendidikan",
-    image: null,
+    image: "images/berita/6.jpeg",
     featured: false,
     readTime: "4 menit"
   },
   {
     id: 7,
-    title: "Buka Puasa Bersama 1000 Jamaah di Alun-Alun Jember",
-    excerpt: "DPD Al-Hidayah mengadakan buka puasa bersama yang dihadiri 1000 jamaah dengan menu makanan bergizi dan ceramah Ramadhan.",
-    content: `<p>Suasana hangat penuh kebersamaan menyelimuti Alun-Alun Jember saat DPD Pengajian Al-Hidayah Kabupaten Jember menggelar acara Buka Puasa Bersama yang dihadiri oleh sekitar 1000 jamaah.</p>
-    <p>Acara yang berlangsung pada pertengahan Ramadhan ini menjadi momen silaturahmi yang mempererat ukhuwah islamiyah antar jamaah dari berbagai kecamatan di Kabupaten Jember.</p>
-    <h2>Menu dan Persiapan</h2>
-    <p>Panitia menyiapkan 1000 porsi makanan bergizi yang dimasak oleh tim katering profesional. Menu yang disajikan meliputi nasi kotak lengkap dengan lauk pauk, ta'jil, dan air mineral.</p>`,
+    title: "Peringatan Hari Ibu 2025 DPD Pengajian Al-Hidayah Kabupaten Jember",
+    excerpt: "DPD Pengajian Al-Hidayah Jember menyelenggarakan peringatan Hari Ibu 2025 dengan mengusung semangat peran perempuan dalam memperkuat ketahanan keluarga dan kemajuan bangsa.",
+    content: `<p>Menyambut momen bersejarah bagi kaum perempuan, <strong>DPD Pengajian Al-Hidayah Kabupaten Jember</strong> menyelenggarakan pengajian khusus dalam rangka memperingati Hari Ibu tahun 2025. Acara ini dihadiri oleh para jemaah dan pengurus dengan suasana yang penuh khidmat dan rasa syukur.</p>
+    <p>Peringatan tahun ini mengusung tema besar: <strong>"Perempuan Hebat, Keluarga Kuat, Indonesia Maju"</strong>. Tema ini menekankan bahwa keberdayaan seorang perempuan dalam rumah tangga merupakan fondasi utama bagi terciptanya keluarga yang tangguh, yang pada akhirnya akan menjadi modal penting bagi kemajuan Indonesia.</p>
+    <blockquote>"Sosok perempuan hebat bukan hanya mereka yang berkarya di luar, tapi juga mereka yang mampu menjadi tiang doa dan pendidikan bagi keluarganya. Jika keluarga kita kuat, maka Indonesia akan maju," ujar pimpinan DPD Pengajian Al-Hidayah Jember dalam tausiyahnya.</blockquote>
+    <h2>Peran Perempuan Al-Hidayah</h2>
+    <p>Kegiatan ini diisi dengan refleksi bersama mengenai peran ibu dalam mendidik generasi yang berakhlakul karimah. Selain itu, dilaksanakan juga sesi doa bersama untuk para ibu serta pemberian apresiasi simbolis kepada perwakilan anggota jemaah yang telah berdedikasi dalam kegiatan sosial kemasyarakatan.</p>
+    <p>Melalui semangat Hari Ibu 2025 ini, Pengajian Al-Hidayah Jember berkomitmen untuk terus membekali anggotanya dengan pengetahuan dan penguatan spiritual. Hal ini bertujuan agar setiap perempuan Al-Hidayah mampu menjadi inspirasi bagi lingkungannya dan berkontribusi nyata bagi pembangunan bangsa melalui ketahanan keluarga.</p>`,
     category: "Ramadhan",
     date: "2026-03-15",
     author: "Panitia Ramadhan",
-    image: null,
+    image: "images/berita/7.jpg",
     featured: false,
     readTime: "3 menit"
   },
   {
     id: 8,
-    title: "Seminar Parenting Islami: Mendidik Anak di Era Digital",
-    excerpt: "Seminar yang menghadirkan pakar pendidikan anak dan psikolog untuk membahas tantangan mendidik anak Muslim di era digital.",
-    content: `<p>DPD Pengajian Al-Hidayah Kabupaten Jember menyelenggarakan Seminar Parenting Islami bertema "Mendidik Anak Muslim di Era Digital" yang dihadiri oleh 300 peserta dari kalangan orang tua dan pendidik.</p>
-    <p>Seminar ini menghadirkan dua narasumber utama yaitu Dr. Hj. Siti Aminah, M.Psi. (Psikolog Anak) dan Ustadz H. Imam Syafi'i, Lc., M.A. (Pakar Pendidikan Islam).</p>
-    <h2>Materi Utama</h2>
-    <ul>
-      <li>Memahami perkembangan psikologi anak di era digital</li>
-      <li>Strategi parenting berbasis nilai-nilai Islam</li>
-      <li>Mengelola screen time anak dengan bijak</li>
-      <li>Membangun komunikasi efektif dengan anak</li>
-    </ul>`,
+    title: "Pelatihan Potong Rambut Bersama GOW dan Pengajian Al-Hidayah Jember",
+    excerpt: "DPD Pengajian Al-Hidayah Jember bekerja sama dengan GOW Kabupaten Jember menyelenggarakan pelatihan potong rambut di Jl. Nusa Indah untuk meningkatkan kemandirian ekonomi perempuan.",
+    content: `<p>Dalam upaya membekali kaum perempuan dengan keterampilan praktis, <strong>DPD Pengajian Al-Hidayah Kabupaten Jember</strong> bekerja sama dengan <strong>Gabungan Organisasi Wanita (GOW) Kabupaten Jember</strong> menyelenggarakan pelatihan potong rambut. Kegiatan produktif ini bertempat di Gedung GOW Kabupaten Jember, Jl. Nusa Indah No. 10, Jember.</p>
+    <p>Pelatihan ini diikuti oleh perwakilan kader organisasi dengan antusiasme tinggi. Kolaborasi ini bertujuan untuk memberikan keahlian baru yang dapat membuka peluang usaha mandiri bagi para anggota, sekaligus mempererat hubungan antarorganisasi wanita di wilayah Jember.</p>
+    <blockquote>"Melalui kebersamaan dengan GOW, kami ingin setiap perempuan memiliki keterampilan yang bernilai ekonomi. Pelatihan potong rambut ini adalah wujud nyata pemberdayaan agar anggota Al-Hidayah semakin mandiri dan produktif dalam membantu kesejahteraan keluarga," ujar salah satu pengurus DPD Pengajian Al-Hidayah Jember.</blockquote>
+    <h2>Praktik dan Pemberdayaan</h2>
+    <p>Selama pelatihan, para peserta mendapatkan bimbingan teknis mulai dari pengenalan alat, teknik memotong dasar, hingga tren gaya rambut terkini. Sesi praktik langsung memungkinkan peserta untuk mengasah keberanian dan ketepatan dalam menggunakan peralatan potong rambut secara profesional.</p>
+    <p>Kegiatan yang berlangsung di Jl. Nusa Indah ini diharapkan tidak hanya berhenti pada pelatihan saja, namun dapat berlanjut menjadi komunitas wirausaha bagi kaum perempuan. Sinergi antara Al-Hidayah dan GOW Jember akan terus ditingkatkan melalui berbagai program pengembangan minat dan bakat di masa mendatang.</p>`,
     category: "Pendidikan",
     date: "2026-01-10",
     author: "Bidang Pendidikan",
-    image: null,
+    image: "images/berita/8.jpg",
     featured: false,
     readTime: "5 menit"
   },
   {
     id: 9,
-    title: "Tabligh Akbar Menyambut Tahun Baru Islam 1448 H",
-    excerpt: "Acara tabligh akbar menyambut tahun baru Hijriyah yang dipenuhi oleh ribuan jamaah dari seluruh Kabupaten Jember.",
-    content: `<p>Memasuki tahun baru Islam 1448 H, DPD Pengajian Al-Hidayah Kabupaten Jember menggelar Tabligh Akbar di Lapangan Jember Sport Garden dengan mengundang penceramah nasional.</p>
-    <p>Ribuan jamaah memadati lokasi acara untuk mendengarkan tausiyah tentang muhasabah diri dan memperbarui semangat keimanan di tahun baru Hijriyah.</p>`,
+    title: "Pengajian Al-Hidayah Jember Terima Anugerah Bintang Abdi Karya Maha Bhakti",
+    excerpt: "DPD Pengajian Al-Hidayah Kabupaten Jember hadir dalam gelaran Bang Pur Award 2025 untuk menerima penghargaan Anugerah Bintang Abdi Karya Maha Bhakti atas dedikasi pengabdian kepada masyarakat.",
+    content: `<p>Apresiasi membanggakan diraih oleh <strong>DPD Pengajian Al-Hidayah Kabupaten Jember</strong> dalam ajang bergengsi <strong>Bang Pur Award</strong> yang diselenggarakan pada Sabtu, 22 November 2025. Organisasi ini dianugerahi penghargaan <strong>Anugerah Bintang Abdi Karya Maha Bhakti</strong> sebagai bentuk pengakuan atas kontribusi nyata dalam bidang sosial, keagamaan, dan kemasyarakatan.</p>
+    <p>Penghargaan ini diberikan sebagai bentuk penghormatan terhadap dedikasi tanpa henti yang dilakukan oleh Al-Hidayah Jember dalam memberdayakan umat serta menjaga nilai-nilai ukhuwah islamiyah di wilayah Kabupaten Jember. Kehadiran jajaran pengurus dalam acara ini menambah suasana khidmat dan kebersamaan di antara para tokoh pengabdi masyarakat lainnya.</p>
+    <blockquote>"Penghargaan Bintang Abdi Karya Maha Bhakti ini adalah hasil kerja keras seluruh kader dan jemaah Al-Hidayah. Ini bukan sekadar piala, melainkan amanah besar untuk terus memberikan manfaat yang lebih luas bagi masyarakat Jember ke depannya," ungkap perwakilan pengurus DPD Pengajian Al-Hidayah Jember.</blockquote>
+    <h2>Momentum Pengabdian</h2>
+    <p>Acara Bang Pur Award yang berlangsung pada penghujung tahun 2025 ini menjadi tonggak sejarah penting bagi perjalanan organisasi. Melalui pencapaian ini, Al-Hidayah Jember semakin mengukuhkan posisinya sebagai organisasi yang tidak hanya fokus pada pengajian rutin, tetapi juga aktif dalam karya bakti nyata bagi kesejahteraan warga.</p>
+    <p>Semangat yang diusung dalam penganugerahan ini diharapkan mampu memicu motivasi baru bagi seluruh anggota untuk terus berinovasi dalam program-program kemanusiaan. Pengajian Al-Hidayah Jember berkomitmen untuk tetap istiqomah dalam jalur pengabdian demi mewujudkan masyarakat yang religius dan sejahtera.</p>`,
     category: "Pengajian",
     date: "2025-12-20",
     author: "Admin Al-Hidayah",
-    image: null,
+    image: "images/berita/9.jpg",
     featured: false,
     readTime: "3 menit"
   }
 ];
 
-const GALLERY_DATA = [
-  {
-    id: 1,
-    title: "Pengajian Akbar Isra Mi'raj 1447 H",
-    event: "Pengajian Akbar",
-    date: "2026-02-15",
-    image: null,
-    color: "#2E7D32"
-  },
-  {
-    id: 2,
-    title: "Santunan Anak Yatim Ramadhan",
-    event: "Santunan",
-    date: "2026-03-01",
-    image: null,
-    color: "#F9A825"
-  },
-  {
-    id: 3,
-    title: "Pelatihan Tahsin Al-Quran",
-    event: "Pendidikan",
-    date: "2026-02-20",
-    image: null,
-    color: "#43A047"
-  },
-  {
-    id: 4,
-    title: "Safari Dakwah ke Pelosok Desa",
-    event: "Safari Dakwah",
-    date: "2026-03-10",
-    image: null,
-    color: "#1B5E20"
-  },
-  {
-    id: 5,
-    title: "Operasi Katarak Gratis",
-    event: "Bakti Sosial",
-    date: "2026-01-25",
-    image: null,
-    color: "#66BB6A"
-  },
-  {
-    id: 6,
-    title: "Wisuda Tahfizh 30 Juz",
-    event: "Pendidikan",
-    date: "2026-03-20",
-    image: null,
-    color: "#FFD54F"
-  },
-  {
-    id: 7,
-    title: "Buka Puasa Bersama 1000 Jamaah",
-    event: "Ramadhan",
-    date: "2026-03-15",
-    image: null,
-    color: "#2E7D32"
-  },
-  {
-    id: 8,
-    title: "Seminar Parenting Islami",
-    event: "Pendidikan",
-    date: "2026-01-10",
-    image: null,
-    color: "#F9A825"
-  },
-  {
-    id: 9,
-    title: "Silaturahmi Antar Pengurus",
-    event: "Organisasi",
-    date: "2026-01-05",
-    image: null,
-    color: "#43A047"
-  },
-  {
-    id: 10,
-    title: "Kegiatan Gotong Royong Masjid",
-    event: "Bakti Sosial",
-    date: "2025-12-28",
-    image: null,
-    color: "#1B5E20"
-  },
-  {
-    id: 11,
-    title: "Lomba Dai Cilik Se-Jember",
-    event: "Pendidikan",
-    date: "2025-12-15",
-    image: null,
-    color: "#66BB6A"
-  },
-  {
-    id: 12,
-    title: "Kajian Subuh Berjamaah",
-    event: "Pengajian Akbar",
-    date: "2025-12-10",
-    image: null,
-    color: "#FFD54F"
-  }
-];
-
-const VIDEO_DATA = [
-  {
-    id: 1,
-    title: "Pengajian Akbar Isra Mi'raj 1447 H - Highlight",
-    date: "2026-02-16",
-    embedId: "dQw4w9WgXcQ",
-    event: "Pengajian Akbar"
-  },
-  {
-    id: 2,
-    title: "Dokumentasi Santunan Anak Yatim Ramadhan 1447 H",
-    date: "2026-03-02",
-    embedId: "dQw4w9WgXcQ",
-    event: "Santunan"
-  },
-  {
-    id: 3,
-    title: "Wisuda Santri Tahfizh - Momen Haru Para Penghafal Quran",
-    date: "2026-03-21",
-    embedId: "dQw4w9WgXcQ",
-    event: "Pendidikan"
-  },
-  {
-    id: 4,
-    title: "Buka Puasa Bersama 1000 Jamaah di Alun-Alun Jember",
-    date: "2026-03-16",
-    embedId: "dQw4w9WgXcQ",
-    event: "Ramadhan"
-  }
-];
 
 const ORG_DATA = {
   name: "DPD Pengajian Al-Hidayah",
@@ -333,4 +209,4 @@ const CONTACT_DATA = {
 };
 
 const CATEGORIES = ["Semua", "Pengajian", "Sosial", "Pendidikan", "Ramadhan"];
-const GALLERY_EVENTS = ["Semua", "Pengajian Akbar", "Santunan", "Pendidikan", "Safari Dakwah", "Bakti Sosial", "Ramadhan", "Organisasi"];
+

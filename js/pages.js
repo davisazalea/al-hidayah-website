@@ -114,9 +114,11 @@ function renderHomePage() {
         <div class="home-cta-content fade-up">
           <h2>Mari Bergabung Bersama Kami</h2>
           <p>Jadilah bagian dari keluarga besar Al-Hidayah Jember. Bersama kita wujudkan masyarakat yang beriman, berilmu, dan berakhlak mulia.</p>
-          <div class="flex justify-center gap-4">
-            <a href="#/kontak" class="btn btn-accent btn-lg">Hubungi Kami ${ICONS.arrowRight}</a>
-            <a href="#/dokumentasi" class="btn btn-outline-white btn-lg">Lihat Dokumentasi</a>
+          <div class="flex justify-center gap-4" style="margin-top:var(--space-6);">
+            <a href="#" class="footer-social-link" title="Facebook" style="width:50px;height:50px;font-size:1.5rem;">${ICONS.facebook}</a>
+            <a href="#" class="footer-social-link" title="Instagram" style="width:50px;height:50px;font-size:1.5rem;">${ICONS.instagram}</a>
+            <a href="#" class="footer-social-link" title="YouTube" style="width:50px;height:50px;font-size:1.5rem;">${ICONS.youtube}</a>
+            <a href="#" class="footer-social-link" title="WhatsApp" style="width:50px;height:50px;font-size:1.5rem;">${ICONS.whatsapp}</a>
           </div>
         </div>
       </div>
@@ -285,80 +287,6 @@ function renderBeritaDetailPage(id) {
   `;
 }
 
-/* --- DOKUMENTASI PAGE --- */
-function renderDokumentasiPage() {
-  const state = window.appState || {};
-  const activeTab = state.docTab || 'foto';
-  const activeEvent = state.docEventFilter || 'Semua';
-
-  let filteredGallery = [...GALLERY_DATA];
-  let filteredVideos = [...VIDEO_DATA];
-
-  if (activeEvent !== 'Semua') {
-    filteredGallery = filteredGallery.filter(g => g.event === activeEvent);
-    filteredVideos = filteredVideos.filter(v => v.event === activeEvent);
-  }
-
-  return `
-    <div class="page-header">
-      <div class="hero-bg-pattern"></div>
-      <div class="container">
-        <div class="page-header-content">
-          ${renderBreadcrumb([
-            { label: 'Beranda', href: '#/' },
-            { label: 'Dokumentasi' }
-          ])}
-          <h1 class="fade-up">Dokumentasi Kegiatan</h1>
-          <p class="fade-up">Galeri foto dan video kegiatan DPD Pengajian Al-Hidayah Kabupaten Jember</p>
-        </div>
-      </div>
-    </div>
-
-    <section class="section">
-      <div class="container">
-        <div class="dokumentasi-tabs fade-up">
-          <button class="doc-tab ${activeTab === 'foto' ? 'active' : ''}" onclick="switchDocTab('foto')">
-            ${ICONS.image} Foto
-          </button>
-          <button class="doc-tab ${activeTab === 'video' ? 'active' : ''}" onclick="switchDocTab('video')">
-            ${ICONS.video} Video
-          </button>
-        </div>
-
-        <div class="dokumentasi-filter fade-up">
-          ${renderFilterTabs(GALLERY_EVENTS, activeEvent)}
-        </div>
-
-        ${activeTab === 'foto' ? `
-          ${filteredGallery.length > 0 ? `
-            <div class="gallery-grid">
-              ${filteredGallery.map(item => renderGalleryItem(item)).join('')}
-            </div>
-          ` : `
-            <div class="empty-state">
-              <div class="empty-state-icon">📸</div>
-              <h3>Belum Ada Foto</h3>
-              <p>Tidak ada foto untuk filter yang dipilih.</p>
-            </div>
-          `}
-        ` : `
-          ${filteredVideos.length > 0 ? `
-            <div class="grid grid-2" style="gap:var(--space-6);">
-              ${filteredVideos.map(v => renderVideoCard(v)).join('')}
-            </div>
-          ` : `
-            <div class="empty-state">
-              <div class="empty-state-icon">🎬</div>
-              <h3>Belum Ada Video</h3>
-              <p>Tidak ada video untuk filter yang dipilih.</p>
-            </div>
-          `}
-        `}
-      </div>
-    </section>
-  `;
-}
-
 /* --- TENTANG PAGE --- */
 function renderTentangPage() {
   return `
@@ -451,94 +379,6 @@ function renderTentangPage() {
           ${renderStatCard(ICONS.home, ORG_DATA.stats.branches, 'Cabang Kecamatan', 'stat-icon-accent')}
           ${renderStatCard(ICONS.book, ORG_DATA.stats.events, 'Kegiatan Terselenggara', 'stat-icon-primary')}
           ${renderStatCard(ICONS.heart, ORG_DATA.stats.beneficiaries, 'Penerima Manfaat', 'stat-icon-accent')}
-        </div>
-      </div>
-    </section>
-  `;
-}
-
-/* --- KONTAK PAGE --- */
-function renderKontakPage() {
-  return `
-    <div class="page-header">
-      <div class="hero-bg-pattern"></div>
-      <div class="container">
-        <div class="page-header-content">
-          ${renderBreadcrumb([
-            { label: 'Beranda', href: '#/' },
-            { label: 'Kontak' }
-          ])}
-          <h1 class="fade-up">Hubungi Kami</h1>
-          <p class="fade-up">Silakan hubungi kami untuk pertanyaan, saran, atau informasi lebih lanjut</p>
-        </div>
-      </div>
-    </div>
-
-    <section class="section">
-      <div class="container">
-        <div class="kontak-layout">
-          <div class="kontak-info">
-            <div class="fade-up">
-              <h3 style="font-size:var(--font-size-2xl);margin-bottom:var(--space-2);">Informasi Kontak</h3>
-              <p style="color:var(--color-text-secondary);margin-bottom:var(--space-6);">Jangan ragu untuk menghubungi kami melalui berbagai channel berikut.</p>
-            </div>
-
-            ${renderContactCard(ICONS.mapPin, 'Alamat', CONTACT_DATA.address)}
-            ${renderContactCard(ICONS.phone, 'Telepon', CONTACT_DATA.phone)}
-            ${renderContactCard(ICONS.whatsapp, 'WhatsApp', CONTACT_DATA.whatsapp)}
-            ${renderContactCard(ICONS.mail, 'Email', CONTACT_DATA.email)}
-            ${renderContactCard(ICONS.globe, 'Website', CONTACT_DATA.website)}
-
-            <div class="fade-up" style="margin-top:var(--space-4);">
-              <h4 style="margin-bottom:var(--space-3);">Ikuti Kami</h4>
-              <div class="flex gap-3">
-                <a href="#" class="footer-social-link" title="Facebook" style="background:var(--color-primary-light);color:var(--color-primary);">${ICONS.facebook}</a>
-                <a href="#" class="footer-social-link" title="Instagram" style="background:var(--color-primary-light);color:var(--color-primary);">${ICONS.instagram}</a>
-                <a href="#" class="footer-social-link" title="YouTube" style="background:var(--color-primary-light);color:var(--color-primary);">${ICONS.youtube}</a>
-                <a href="#" class="footer-social-link" title="WhatsApp" style="background:var(--color-primary-light);color:var(--color-primary);">${ICONS.whatsapp}</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="kontak-form-card fade-up">
-            <h3>Kirim Pesan</h3>
-            <p>Isi form di bawah ini dan kami akan segera merespons pesan Anda.</p>
-            <form id="contact-form" onsubmit="handleContactSubmit(event)">
-              <div class="form-group">
-                <label class="form-label" for="contact-name">Nama Lengkap *</label>
-                <input type="text" class="form-input" id="contact-name" name="name" placeholder="Masukkan nama lengkap" required>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="contact-email">Email *</label>
-                <input type="email" class="form-input" id="contact-email" name="email" placeholder="Masukkan email" required>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="contact-phone">No. Telepon</label>
-                <input type="tel" class="form-input" id="contact-phone" name="phone" placeholder="Masukkan nomor telepon">
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="contact-subject">Subjek *</label>
-                <input type="text" class="form-input" id="contact-subject" name="subject" placeholder="Subjek pesan" required>
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="contact-message">Pesan *</label>
-                <textarea class="form-textarea" id="contact-message" name="message" placeholder="Tulis pesan Anda di sini..." rows="5" required></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary btn-lg" style="width:100%;" id="contact-submit-btn">
-                ${ICONS.send} Kirim Pesan
-              </button>
-            </form>
-          </div>
-        </div>
-
-        <!-- Map -->
-        <div class="kontak-map fade-up">
-          <iframe 
-            src="${CONTACT_DATA.mapEmbed}" 
-            allowfullscreen="" 
-            loading="lazy"
-            title="Lokasi Al-Hidayah Jember">
-          </iframe>
         </div>
       </div>
     </section>

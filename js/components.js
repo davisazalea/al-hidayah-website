@@ -81,9 +81,7 @@ function renderNavbar(currentPage = 'beranda') {
   const pages = [
     { id: 'beranda', label: 'Beranda', hash: '#/' },
     { id: 'berita', label: 'Berita', hash: '#/berita' },
-    { id: 'dokumentasi', label: 'Dokumentasi', hash: '#/dokumentasi' },
-    { id: 'tentang', label: 'Tentang', hash: '#/tentang' },
-    { id: 'kontak', label: 'Kontak', hash: '#/kontak' }
+    { id: 'tentang', label: 'Tentang', hash: '#/tentang' }
   ];
 
   const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
@@ -92,7 +90,7 @@ function renderNavbar(currentPage = 'beranda') {
     <nav class="navbar navbar-transparent" id="main-navbar">
       <div class="navbar-inner">
         <a href="#/" class="navbar-brand" id="navbar-brand">
-          <div class="brand-icon">🕌</div>
+          <div class="brand-icon"><img src="images/logo/Logo Pengajian Al-Hidayah.png" alt="Logo Al-Hidayah" class="brand-logo"></div>
           <div class="brand-text">
             <span class="brand-name">Al-Hidayah</span>
             <span class="brand-sub">Kab. Jember</span>
@@ -127,7 +125,7 @@ function renderFooter() {
         <div class="footer-grid">
           <div class="footer-about">
             <div class="footer-brand">
-              <div class="footer-brand-icon">🕌</div>
+              <div class="footer-brand-icon"><img src="images/logo/Logo Pengajian Al-Hidayah.png" alt="Logo Al-Hidayah" class="brand-logo"></div>
               <span class="footer-brand-name">Al-Hidayah Jember</span>
             </div>
             <p>${ORG_DATA.shortDesc}</p>
@@ -143,9 +141,7 @@ function renderFooter() {
             <div class="footer-links">
               <a href="#/" class="footer-link">${ICONS.chevronRight} Beranda</a>
               <a href="#/berita" class="footer-link">${ICONS.chevronRight} Berita</a>
-              <a href="#/dokumentasi" class="footer-link">${ICONS.chevronRight} Dokumentasi</a>
               <a href="#/tentang" class="footer-link">${ICONS.chevronRight} Tentang Kami</a>
-              <a href="#/kontak" class="footer-link">${ICONS.chevronRight} Kontak</a>
             </div>
           </div>
           <div class="footer-col">
